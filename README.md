@@ -4,6 +4,20 @@ This repository provides guidelines, resources and practical instructions for th
 
 The project focuses on predicting protein subcellular localization from amino acid sequences by investigating different input representations and machine learning approaches.
 
+## Demo Files
+
+Two example files are provided in this repository to help you submit a test job.
+
+Before running the job, make sure to update the Python environment path in `test.sh` to match your own environment.
+
+The provided `requirements.txt` contains only the packages needed to run the test.
+
+To submit the job, run:
+
+```bash
+sbatch test.sh
+```
+
 ## Project overview
 
 The project involves comparing three types of protein representations:
